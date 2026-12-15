@@ -163,3 +163,4 @@ h1, h2, h3 { font-weight: 700; margin: 0; }
 .slide img { display: block; width: 100%; height: 340px; object-fit: cover; border-radius: 2px; cursor: zoom-in; }
 .day > p.swipe { text-align: center; font-size: .78rem; margin: 4px 0 0; opacity: .6; }
 .filters { padding-right: 64px; }
+.slide.vid video { display:block; width:100%; height:340px; object-fit:cover; border-radius:2px; background:#000; }
