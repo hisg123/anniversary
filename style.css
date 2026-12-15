@@ -140,3 +140,26 @@ h1, h2, h3 { font-weight: 700; margin: 0; }
   .reveal { opacity: 1; transform: none; transition: none; }
   .hearts { display: none; }
 }
+
+/* 날짜/장소 타임라인 */
+.filters { position: sticky; top: 0; z-index: 20; display: flex; gap: 8px; overflow-x: auto; padding: 12px 16px; margin-top: 18px; background: rgba(251,243,238,.92); backdrop-filter: blur(6px); scrollbar-width: none; }
+.filters::-webkit-scrollbar { display: none; }
+.chip { flex: none; border: 1px solid var(--rose-deep); background: #fff; color: var(--rose-deep); border-radius: 999px; padding: 7px 14px; font: inherit; font-size: .92rem; cursor: pointer; }
+.chip.on { background: var(--rose-deep); color: #fff; }
+.month { text-align: center; font-size: 1.7rem; margin: 46px 0 6px; }
+.month .script { font-size: 1.2rem; color: var(--rose-deep); margin-right: 4px; }
+.day { margin: 22px 0; }
+.day[hidden], .month[hidden] { display: none; }
+.day-head { display: flex; justify-content: space-between; align-items: baseline; padding: 0 20px; }
+.day .date { font-family: "Gaegu", cursive; font-size: 1.7rem; font-weight: 700; color: var(--rose-deep); }
+.day .date i { font-style: normal; font-size: 1rem; opacity: .7; }
+.day .place { font-size: .85rem; color: var(--soft); }
+.day h4 { margin: 2px 20px 0; font-size: 1.15rem; }
+.day > p { margin: 6px 20px 12px; color: var(--soft); font-size: .98rem; }
+.strip { display: flex; gap: 10px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 0 20px 6px; scrollbar-width: none; }
+.strip::-webkit-scrollbar { display: none; }
+.slide { flex: none; width: 78%; scroll-snap-align: center; background: #fff; padding: 8px 8px 8px; border-radius: 4px; box-shadow: 0 6px 18px rgba(120,70,60,.15); }
+.strip:has(.slide:only-child) .slide { width: 100%; }
+.slide img { display: block; width: 100%; height: 340px; object-fit: cover; border-radius: 2px; cursor: zoom-in; }
+.day > p.swipe { text-align: center; font-size: .78rem; margin: 4px 0 0; opacity: .6; }
+.filters { padding-right: 64px; }
